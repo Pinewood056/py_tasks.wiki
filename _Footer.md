@@ -1,0 +1,1 @@
+![](https://bizcom.kz/wp-content/uploads/2014/12/footer-background-011.jpg)
